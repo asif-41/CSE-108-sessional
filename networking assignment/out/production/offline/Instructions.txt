@@ -1,0 +1,7 @@
+To log in, type 'login' in cmd.
+To see current loggen in users, type 'show' in cmd. Add some text as your feedback.
+To send some information to all users, write 'sendToAll' and then your text. (Only authorized for admins)
+To send a message to your friend, write 'sendTo' and then your friends username and then your text or filepath.
+To log out, type 'logout' in cmd. Add some text as your feedback.
+To get help anytime, type 'helpMe' in your cmd.
+To exit, type 'exit' in cmd.

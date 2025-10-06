@@ -1,0 +1,47 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# C++ compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.vs/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# JavaFX specific
+build/
+dist/
+target/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+
+# Log files
+*.log
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Package files
+*.dmg
+*.pkg
+*.deb
+*.rpm

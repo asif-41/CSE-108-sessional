@@ -1,0 +1,35 @@
+A curated list of awesome JavaFX libraries, books, frameworks, etc
+
+https://github.com/mhrimaz/AwesomeJavaFX
+
+Oracle tutorials
+
+https://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm
+
+http://docs.oracle.com/javase/8/javase-clienttechnologies.htm
+
+http://docs.oracle.com/javase/8/javafx/user-interface-tutorial/ui_controls.htm#JFXUI336
+
+http://docs.oracle.com/javase/8/javafx/user-interface-tutorial/charts.htm#JFXUI577
+
+http://docs.oracle.com/javase/8/javafx/events-tutorial/events.htm#JFXED117
+
+http://docs.oracle.com/javase/8/javafx/user-interface-tutorial/list-view.htm#CEGGEDBF
+
+http://docs.oracle.com/javase/8/javafx/user-interface-tutorial/table-view.htm#CJAGAAEE
+
+
+Other good tutorials
+
+http://code.makery.ch/library/javafx-8-tutorial/
+
+http://tutorials.jenkov.com/javafx/index.html
+
+http://zetcode.com/gui/javafx/
+
+http://zetcode.com/gui/javafx/animation/
+
+
+Scene Builder
+
+http://gluonhq.com/products/scene-builder/

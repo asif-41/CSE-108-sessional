@@ -1,0 +1,10 @@
+9
+1 A B true true
+2 z B true true
+3 C B false true
+4 F B false true
+5 D B true true
+6 X B true true
+7 b B true true
+8 e B true true
+9 T B false false
